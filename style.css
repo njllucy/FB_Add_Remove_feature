@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Georgia, 'Times New Roman', Times, serif';
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:  cornflowerblue;
+}
+#card{
+    height: 400px;
+    width: 300px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding: 30px;
+    text-align: center;
+}
+#card h1{
+    font-size: 25px;
+    margin: 10px 0;
+
+}
+#card img{
+    border-radius: 10px;
+    height: 55%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+#card h5{
+    font-size: 25px;
+    color: crimson;
+    margin: 10px 0;
+}
+
+#card button{
+    padding: 10px 5px;
+    width: 50%;
+    border: none;
+    border-radius: 5px;
+    background-color: cornflowerblue;
+    color:white;
+    font-weight: 700;
+    
+}
+#btn-container #rmv{
+    background-color: rgb(225, 225, 235);
+    color: black;
+}
+#btn-container{
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+}
